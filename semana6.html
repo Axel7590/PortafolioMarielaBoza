@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semana 6 - Portafolio Mariela Boza</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      line-height:1.6;
+      color:#333;
+      background: linear-gradient(160deg, #f2f2f2, #e0dcd3);
+      overflow-x: hidden;
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    body.fade-out {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    header {
+      background: linear-gradient(135deg, #D2691E, #FF8C00);
+      color:white;
+      padding:2rem 1rem;
+      text-align:center;
+      font-family:'Playfair Display', serif;
+      animation: slideDown 1s ease forwards;
+    }
+
+    header h1 {
+      font-size:2.5rem;
+      color:#fff;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+      opacity: 0;
+      animation: fadeIn 1.5s ease forwards 0.5s;
+    }
+
+    header p {
+      font-size:1.1rem;
+      font-weight:400;
+      opacity: 0;
+      animation: fadeIn 1.5s ease forwards 1s;
+    }
+
+    main { 
+      max-width:900px; 
+      margin:2rem auto; 
+      padding:0 1rem; 
+    }
+
+    section {
+      background:#fff;
+      padding:2rem;
+      border-radius:12px;
+      box-shadow:0 12px 35px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 1.2s ease forwards 1.3s;
+    }
+
+    section h2 {
+      color:#D2691E;
+      margin-bottom:1rem;
+    }
+
+    .imagen-semana {
+      margin-top:2rem;
+      text-align:center;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 1.2s ease forwards 1.6s;
+    }
+
+    .imagen-semana img {
+      max-width:100%;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align:center;
+      padding:1.5rem;
+      background: linear-gradient(135deg, #D2691E, #FF8C00);
+      color:white;
+      font-size:0.9rem;
+      margin-top:2rem;
+      opacity: 0;
+      animation: fadeIn 1.2s ease forwards 2s;
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-100%); }
+      to { transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity:0; }
+      to { opacity:1; }
+    }
+
+    @keyframes fadeUp {
+      from { opacity:0; transform: translateY(30px); }
+      to { opacity:1; transform: translateY(0); }
+    }
+
+    .btn-regresar {
+      display:inline-block;
+      margin-top:1.5rem;
+      text-decoration:none;
+      color:white;
+      background: linear-gradient(135deg, #D2691E, #FF8C00);
+      padding:0.8rem 1.5rem;
+      border-radius:8px;
+      font-weight:500;
+      transition: all 0.3s ease;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1.2s ease forwards 1.9s;
+    }
+
+    .btn-regresar:hover {
+      background: linear-gradient(135deg, #FF8C00, #D2691E);
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Semana 6</h1>
+    <p>Detalles del trabajo y avances</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contenido de la Semana</h2>
+      <p>
+        <b>Examen escrito:</b>
+
+<br>Me permitió identificar los temas que más
+domino y por ende los que necesito
+reforzar.
+<br><b>Aspectos importantes que debo manejar:</b>
+<br>Leer con atención cada pregunta para ser
+más precisa al contestar.
+<br>Manejar el tiempo.
+<br>Priorizar respuestas.
+<br>Tener un orden.
+<br>Estructurar mis argumentos.
+      </p>
+
+      <div class="imagen-semana">
+        <img src="1002045728.webp" alt="Imagen representativa de la semana 1">
+      </div>
+
+      <a href="index.html" class="btn-regresar">← Regresar al inicio</a>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Mariela Boza - Todos los derechos reservados
+  </footer>
+
+  <script>
+    // Animación al hacer clic en "Regresar"
+    document.querySelector(".btn-regresar").addEventListener("click", function(e){
+      e.preventDefault(); // evitar que cambie instantáneamente
+      document.body.classList.add("fade-out");
+      setTimeout(() => {
+        window.location.href = this.href;
+      }, 800); // espera el tiempo de la animación
+    });
+  </script>
+
+</body>
+</html>
